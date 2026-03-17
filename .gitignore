@@ -1,0 +1,18 @@
+# Root gitignore (repo contains Next.js app in /app)
+
+.DS_Store
+
+# App build artifacts / deps
+app/node_modules/
+app/.next/
+app/out/
+
+# Local-only storage fallback
+app/.localdata/
+
+# Env
+app/.env*
+
+# Vercel
+.vercel/
+

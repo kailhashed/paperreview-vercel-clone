@@ -1,0 +1,21 @@
+---
+description: Multi-agent coordination rules (orchestrator + roles)
+globs:
+  - "**/*"
+---
+
+## Shared rules (all agents)
+- Write changes as **small, atomic** patches.
+- Keep scope aligned with assigned role.
+- Put coordination artifacts in `agents/runs/<run-id>/`.
+- Always finish by updating your `handoff.md`.
+
+## Orchestrator rules
+- Maintain `agents/runs/<run-id>/RUN_SUMMARY.md` as the single source of truth.
+- Prefer parallelism first, integration second.
+- Resolve conflicts by choosing the simplest approach and documenting it.
+
+## Role agent rules
+- Do not “helpfully” refactor outside your scope.
+- If blocked, write a concrete unblock request into `RUN_SUMMARY.md` under **blocked**.
+
